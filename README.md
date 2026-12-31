@@ -7,9 +7,6 @@ DOM Wrapper for JavaScript / TypeScript.
 UIBuilder provides a direct API for creating, manipulating and composing HTML elements without requiring a virtual DOM or a component rendering system.
 
 UIBuilder focuses on providing **low-level UI primitives** that can be composed freely instead of providing a large collection of specialized pre-built components.
-
-<img width="100%"  alt="bot-expressions" src="https://github.com/user-attachments/assets/7fb20e8f-7d73-4f52-9279-c91cd8cd3068" />
-
 ---
 
 # API
